@@ -1,0 +1,118 @@
+SPECYFIKACJA PROJEKTU WIZYTÓWKI (PORTFOLIO)
+Imię i nazwisko: Weronika Zacłona
+
+
+CEL STRONY I GRUPA DOCELOWA
+
+
+Strona portfolio jest kierowana głównie do rekruterów IT, firm technologicznych, zespołów zajmujących się analizą danych, AI, cloud computing oraz projektami data-driven. Jej głównym celem jest profesjonalne zaprezentowanie moich umiejętności technicznych, doświadczenia, osiągnięć akademickich oraz zainteresowań związanych z analizą danych, ekonometrią, sztuczną inteligencją i technologią.
+
+
+ZAPLANOWANA KOLORYSTYKA I STYL
+
+
+Główne kolory:
+Nowoczesny, technologiczny styl z dominującymi odcieniami niebieskiego, fioletu i turkusu. Strona powinna mieć minimalistyczny wygląd, jasne lub ciemne tło oraz dynamiczne akcenty kolorystyczne podkreślające profesjonalny charakter portfolio.
+Paleta HEX:
+#0080F0
+#7263F7
+#0134F0
+#00CBF0
+#6700F0
+#5073F0
+
+
+STRUKTURA I TREŚĆ STRONY
+
+
+SEKCJA: NAGŁÓWEK (Hero Section)
+Główne hasło/powitanie:
+Cześć, jestem Weronika Zacłona
+
+Podtytuł:
+
+Studentka informatyki i ekonometrii, zainteresowana analizą danych, sztuczną inteligencją, ekonometrią oraz technologicznym rozwiązywaniem problemów.
+
+Plik ze zdjęciem:
+profilowe.jpg
+
+SEKCJA: O MNIE (About me)
+
+Jestem studentką informatyki i ekonometrii na Akademii Górniczo-Hutniczej w Krakowie. Interesuję się analizą danych, ekonometrią, rynkami finansowymi oraz wykorzystaniem technologii w rozwiązywaniu złożonych problemów. Pełnię funkcję Prezeski Zarządu Koła Naukowego „Ekonometryk”, gdzie rozwijam umiejętności organizacyjne, przywódcze i komunikacyjne. Łączę analityczne podejście z dużą determinacją, co potwierdzają moje osiągnięcia naukowe, konferencyjne oraz sportowe.
+
+SEKCJA: UMIEJĘTNOŚCI (Skills)
+Analiza danych i programowanie:
+Python
+pandas
+NumPy
+matplotlib
+PyTorch
+machine learning
+sieci neuronowe
+SQL
+R
+C# - programowanie obiektowe
+
+Data, cloud & AI:
+Databricks
+Apache Spark
+Azure Cloud
+Power Apps
+Power BI
+Prompt engineering
+Statystyka, ekonometria i finanse:
+ekonometria
+statystyka stosowana
+modelowanie statystyczne
+wizualizacja danych
+analiza danych finansowych
+analiza techniczna
+metody resamplingu i replikacji
+
+Narzędzia:
+Excel
+Git
+GitHub
+bazy danych
+
+Kompetencje miękkie:
+praca zespołowa
+komunikacja
+prezentacje
+analityczne myślenie
+logiczne rozumowanie
+rozwiązywanie problemów
+zarządzanie czasem
+adaptacyjność
+leadership
+dbałość o szczegóły
+
+SEKCJA: PROJEKTY / DOŚWIADCZENIE
+
+Projekt 1:
+Intern - Data, Cloud & AI Transformation, Euroclear
+Krótki opis:
+Praca w międzynarodowym zespole przy inicjatywach związanych z danymi, chmurą i sztuczną inteligencją. W ramach doświadczenia wykorzystywane są technologie takie jak Python, SQL, Databricks, Spark, Azure Cloud oraz Power Apps.
+
+Projekt 2:
+Prezeska Zarządu Koła Naukowego „Ekonometryk”
+Krótki opis:
+Zarządzanie czterema zespołami: marketingu, logistyki, treści akademickich oraz współpracy zewnętrznej. Organizacja konferencji z zakresu analizy danych dla 60 uczestników oraz wspieranie rozwoju akademickiego członków koła.
+
+Projekt 3:
+Barbórka Conference - prezentacje naukowe
+Krótki opis:
+Prezentacja badań dotyczących strategii inwestycyjnych i analizy technicznej podczas Barbórki Conference 2024. Zdobycie 2. miejsca podczas Barbórki Conference 2025 za pracę dotyczącą interfejsów AI i pozyskiwania informacji.
+
+Projekt 4:
+Fake Busters Hackathon
+Krótki opis:
+Udział w hackathonie dotyczącym wykrywania dezinformacji i weryfikacji informacji. Projekt rozwijał umiejętności analityczne, krytyczne myślenie oraz pracę zespołową.
+
+SEKCJA: KONTAKT
+Dane kontaktowe:
+E-mail: werkazaclona@gmail.com
+Telefon: +48 534 783 798
+Lokalizacja: Kraków, Polska
+LinkedIn: linkedin.com/in/weronika-zacłona-872395313
+GitHub: github.com/weronikaz15

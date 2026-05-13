@@ -1,0 +1,4 @@
+Flexbox jest lepszy jak chcemy coś ułożyć w jednej linijce albo kolumnie. 
+Przy bardziej skomplikowanych elementach może być niewygodny.
+CSS Grid umożliwia układanie elementów w kolumach i wierszach jednocześnie. 
+Będzie lepszy do bardziej skompikowanych układów strony.
